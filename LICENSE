@@ -1,7 +1,7 @@
 Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
 CC BY-NC-ND 4.0
 
-Copyright (c) 2026 Sibishan Ravindran
+Copyright (c) 2026 Bawen Krishnakumar & Sibishan Ravindran
 
 This portfolio, including but not limited to architectural designs, drawings,
 renders, diagrams, images, photographs, written content, and presentation
@@ -31,6 +31,16 @@ https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
 
 Human-readable summary:
 https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+Source code:
+
+This website is built with plain HTML, CSS, and JavaScript by Sibishan
+Ravindran. The source code and the portfolio materials it presents are
+published at:
+https://github.com/sibishan/kbawen-portfolio
+
+The CC BY-NC-ND 4.0 licence above applies to the portfolio content presented
+by this website.
 
 Unless otherwise stated, all rights are reserved for project designs, drawings,
 renders, diagrams, images, photographs, written content, and presentation
